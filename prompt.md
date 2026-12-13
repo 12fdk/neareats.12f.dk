@@ -92,6 +92,28 @@ Lisbon last year…"). Write from generally-known practice instead.
 
 ---
 
+## 0b. Before you write: the site is not indexed (read this first)
+
+On 2026-12-13 Google Search Console reported every URL on this site, the
+homepage included, as **Crawled – currently not indexed** (issue #45). Google
+read the posts and chose not to index them. More posts of the same kind will
+not fix that; better ones might. So, until GSC shows pages indexed again:
+
+- **Quality over cadence.** If you cannot write a post with something a reader
+  would not find in the first five search results, skip the week and say so in
+  the report. A skipped week costs nothing; a thin post costs the whole site.
+- **First-hand material in every post:** at least one app screenshot that
+  illustrates the point (`![alt](/images/screenshots/en-US/<file>.webp
+  "caption")` renders in a phone frame; files are in that folder), plus concrete
+  worked examples. No caption may contain the word NearEats (nudge budget).
+- **Link into the landing pages.** The app-intent and competitor questions are
+  answered under `/find/` and `/compare/` (sources in `pages/`). Link the one or
+  two that match the post, and do not write a blog post that competes with one
+  of those pages for the same query — improve the page instead.
+- Competitor comparisons now live in `/compare/`. A blog comparison post should
+  be a reader's question (e.g. "Google Maps vs Apple Maps for finding food"),
+  not a duplicate of an existing compare page.
+
 ## 1. Topic selection — start from live demand
 
 ```
