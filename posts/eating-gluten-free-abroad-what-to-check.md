@@ -5,6 +5,7 @@ lede: "Gluten-free travel fails less often than you'd expect. The places that fa
 excerpt: "The menu words that mean gluten in ten languages, the 'safe' dishes that aren't, and what to ask the waiter before you order."
 tag: dietary
 date: 2026-08-27
+modified: 2026-12-13
 keywords: "gluten-free abroad, eating gluten-free in a foreign country, celiac while travelling, gluten-free restaurants abroad, coeliac travel"
 summary: >
   A practical guide to eating gluten-free in an unfamiliar city: which menu
@@ -143,7 +144,11 @@ know that before you commit.
 You can settle most of this from the pavement — a two-line message, a phone
 call, or an app like NearEats that lists a venue's diet options before you walk
 over. Walking in and reading the menu works too. The point is only to move the
-question earlier than the plate.
+question earlier than the plate. What a map's [gluten-free tag can and can't tell you](/find/gluten-free-restaurant-finder-app/)
+is worth knowing first, and if you are coeliac, the [Find Me Gluten Free comparison](/compare/find-me-gluten-free-alternative/)
+covers the specialist route.
+
+![A venue's features list: vegan, halal, gluten-free and organic diet badges, family-friendly, outdoor seating, Wi-Fi and wheelchair accessible](/images/screenshots/en-US/06-Amenities.webp "Diet badges on a venue: a starting point for the questions, not the answer.")
 
 ## What not to ask — and what to do instead
 

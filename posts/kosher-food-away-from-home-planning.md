@@ -5,6 +5,7 @@ lede: "Kosher eating away from home is a planning problem, not a search problem.
 excerpt: "The supervision symbols and what they cover, the five questions to settle before you eat, the passover trap, and why 'certified' is doing more work than you think."
 tag: dietary
 date: 2026-07-16
+modified: 2026-12-13
 keywords: "kosher food while travelling, find kosher restaurants abroad, kosher travel planning, kosher supervision symbols, eating kosher in a new city"
 summary: >
   A practical guide to eating kosher in a city where no one is around who can
@@ -130,7 +131,9 @@ NearEats will get you to the address and show whether a place carries the
 dietary badges before you walk over; the verification itself is still a
 phone call. The same planning logic applies if you are travelling
 gluten-free instead of kosher — the [gluten-free method](/blog/eating-gluten-free-abroad-what-to-check/)
-is the sibling problem, and the pre-visit questions look almost the same.
+is the sibling problem, and the pre-visit questions look almost the same. What a [kosher tag on a map](/find/kosher-restaurant-finder-app/) can and can't tell you is a short read.
+
+![A venue's features list: vegan, halal, gluten-free and organic diet badges, family-friendly, outdoor seating, Wi-Fi and wheelchair accessible](/images/screenshots/en-US/06-Amenities.webp "Diet badges on a venue: a map record to check, not a supervision certificate.")
 
 ## The short version
 

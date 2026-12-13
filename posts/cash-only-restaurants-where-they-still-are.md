@@ -5,6 +5,7 @@ lede: "The card declines, the queue behind you is not amused, and the server has
 excerpt: "Where cash-only rules still apply — from tourist bars to the EU cash-payment caps — and the checks that find a cash-only place before you sit down, not at the till."
 tag: eating-out
 date: 2026-08-24
+modified: 2026-12-13
 keywords: "cash only restaurant, cash payment rules, cash limits Europe, paying cash abroad, restaurant payment"
 summary: >
   A practical guide to cash-only rules when eating out: which types of
@@ -79,8 +80,10 @@ You can settle the payment question from the pavement, the way you settle the op
 - **The payment list on the door.** Most venues that are cash-only or cash-restricted put it up front — a small sticker, a hand-written card, a QR code. If the door says "Cash only" or "No cards", the question is settled. If the door says nothing, the question is not settled.
 - **The venue's website or social profile.** The "about" or "info" page is where a cash-only venue will say so, because they want to set the expectation. A venue that takes cards rarely needs to say it, which is the asymmetry that makes the absence of a payment list a weak signal.
 - **A phone call.** The fastest way to settle it if the website is thin. "Do you take cards?" is a two-second question and a yes or a no. If the answer is no, you now have a choice before you walk in, and that is the whole point.
-- **A details app that flags cash-only places.** The payment method is one of the fields that a place can have in a map database, and a few apps — NearEats does it as a red badge on the place card — surface it as a badge rather than leaving it in a paragraph. This is the check you can do while walking over, which makes it the last one in the list and the first one you do. If the badge is not there, the payment method is not in the data, and the question moves back to the door and the website.
+- **A details app that flags cash-only places.** The payment method is one of the fields that a place can have in a map database, and a few apps — NearEats does it as a red badge on the place card — surface it as a badge rather than leaving it in a paragraph — the [warning badges are part of the arrive-somewhere-new check](/find/restaurant-finder-app-for-travel/). This is the check you can do while walking over, which makes it the last one in the list and the first one you do. If the badge is not there, the payment method is not in the data, and the question moves back to the door and the website.
 - **Reviews.** People remember the cash-only surprise vividly, which is why "they are cash only" is one of the most reliable things a review will tell you. The catch is the same as with any review — it describes the last time, and a venue that added a terminal last month has not had a chance to update the review.
+
+![The restaurant list showing a red Cash only warning badge ahead of the vegetarian, halal and dog-friendly badges on the same venue](/images/screenshots/en-US/07-Warnings.webp "Cash only shown as a red warning, ahead of the diet badges on the same place.")
 
 None of these are a guarantee, and the venue can change the answer between your check and your walk-in. The same logic settles the [open-now question](/blog/what-open-now-actually-means/) — the answer is usually settled before you walk in, and the ones that are not are the ones where the venue is genuinely uncertain. The point is that the question gets asked before you order, not after.
 

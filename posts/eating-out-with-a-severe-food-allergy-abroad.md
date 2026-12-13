@@ -5,6 +5,7 @@ lede: "A severe food allergy in a city you don't know is not a menu-reading prob
 excerpt: "The pre-visit question that separates a careful kitchen from a careless one, the dish types to trust and to doubt, and the honest limit: no check is a guarantee, only the kitchen can speak to its own."
 tag: dietary
 date: 2026-07-20
+modified: 2026-12-13
 keywords: "food allergy while travelling, eating out with a food allergy abroad, severe food allergy abroad, restaurant allergy cross-contamination, peanut allergy travelling"
 summary: >
   A practical guide for someone with a severe (IgE-mediated) food allergy
@@ -206,7 +207,10 @@ On the practical side of settling the first meal: walking down the street and
 reading menus works, phoning ahead works, asking a local works. An app like
 NearEats is one way to do the checking from the pavement — it lists a venue's
 diet options and accessibility before you walk over — and the point is only to
-move the question earlier than the plate.
+move the question earlier than the plate. A diet tag is a map record, not an allergen statement — the
+[guide to gluten-free tags](/find/gluten-free-restaurant-finder-app/) explains what such a tag can and can't carry.
+
+![A venue detail screen showing an award badge, today's opening hours, the walking time and a directions button](/images/screenshots/en-US/05-VenueDetail.webp "Hours, walking time and directions on one screen, so the phone call is the only step left.")
 
 ## The short version
 

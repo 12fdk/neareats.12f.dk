@@ -5,6 +5,7 @@ lede: "The first month in a new city is when you eat well by accident and badly 
 excerpt: "The 20-minute ring that matters, the venue types that become regulars, how to vet a place in one visit, and the three things to settle before you call a table your own."
 tag: city-guides
 date: 2026-08-11
+modified: 2026-12-13
 keywords: "moving to a new city, new city food, finding regular restaurants, first month in a new city, settling in"
 summary: >
   A practical method for building your regular eating places during the first
@@ -179,13 +180,16 @@ ordering the second option, and letting the place become familiar.
 
 A map app or an app like NearEats is the right tool for the pre-walk check
 here: whether a place is open now, whether it is wheelchair accessible,
-whether the price range fits — the facts that decide whether you walk over
+whether it takes cards — the facts that decide whether you walk over
 before you walk over. Walking the ring is the discovery engine; the app is
 the check before the walk. Neither replaces the other. That said, crowd-sourced
 map data is thin in a neighbourhood that has just been getting busy — new
 places appear without hours, old places disappear without notice — so treat the
 app as a starting point, not a source of truth, and confirm anything that
-matters (the kitchen close, the service charge) with the place itself.
+matters (the kitchen close, the service charge) with the place itself. The [restaurant finder for travellers](/find/restaurant-finder-app-for-travel/) page covers
+the arrive-somewhere-new routine in more detail.
+
+![A map of a city centre with dozens of restaurant pins, dense areas collapsed into numbered clusters](/images/screenshots/en-US/01-MapClusters.webp "The first look at a new neighbourhood: every place to eat, clustered on one map.")
 
 ## The short version
 

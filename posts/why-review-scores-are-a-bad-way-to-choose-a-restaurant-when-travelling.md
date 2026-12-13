@@ -6,6 +6,7 @@ lede: "A 4.5-star restaurant in a city where 4.5 is the floor is a different ani
 excerpt: "Review scores are anchored to the city they're in, not to your expectations. What 4.4 actually means, the signals that survive travel, and the one question worth asking before you order."
 tag: travel-tips
 date: 2026-08-15
+modified: 2026-12-13
 keywords: "review scores while travelling, how to choose a restaurant abroad, restaurant ratings abroad, review score meaning, choosing a restaurant in a new city"
 summary: >
   Why a review score of 4.4 means something different in Copenhagen than in
@@ -132,7 +133,10 @@ stuck on — is NearEats, which shows open-now status, diet options and
 wheelchair access as plain facts rather than a score. It's one way to do
 it; walking down the street and reading the door works too, and asking a
 local works, and the review score is a starting point for all of it. But
-checking first saves the walk.
+checking first saves the walk. For the review apps themselves, see [Yelp and its alternatives](/compare/yelp-alternative/)
+and [Tripadvisor for restaurants](/compare/tripadvisor-alternative/).
+
+![A venue detail screen showing an award badge, today's opening hours, the walking time and a directions button](/images/screenshots/en-US/05-VenueDetail.webp "Facts instead of a score: today's hours, the walking time and directions.")
 
 ## The short version
 

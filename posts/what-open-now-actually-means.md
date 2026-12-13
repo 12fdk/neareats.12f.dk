@@ -5,6 +5,7 @@ lede: "You plan the whole evening around a place, cross town, and the kitchen cl
 excerpt: "Kitchen close, split hours, public holidays and the data problem behind opening hours — how to check before you walk across town."
 tag: eating-out
 date: 2026-08-20
+modified: 2026-12-13
 keywords: "restaurant opening hours, kitchen close time, is the restaurant open now, split opening hours, restaurant open late"
 summary: >
   A practical explanation of why opening hours are hard to get right: the
@@ -140,11 +141,13 @@ NearEats shows whether a place is open right now, and it flags the things
 that are likely to be wrong — like a place that is cash-only, or not
 wheelchair accessible — which is the same category of problem as a schedule
 you cannot trust. It is one way to do the check, alongside the phone call
-and the sign on the door. If you are trying to plan the whole late evening —
+and the sign on the door — here is [how the open-now status is worked out](/find/restaurants-open-now-app/). If you are trying to plan the whole late evening —
 not just whether a place is open, but where food is actually still going
 out the door at 22:30 in a city you don't know —
 [finding a place open late](/blog/finding-a-place-open-late-in-a-city-you-dont-know/)
 is the bigger problem, and this post is the first part of it.
+
+![A list of fourteen restaurants nearby, each card showing open-now status, cuisine, diet badges and walking time](/images/screenshots/en-US/02-MainList.webp "Open now, closing soon or closed on every card — a claim from the listed hours, worth confirming at the edges.")
 
 ## What to check, in order
 

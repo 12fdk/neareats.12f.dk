@@ -5,6 +5,7 @@ lede: "A table for one feels awkward because of where you sit and when you go, n
 excerpt: "The seat that makes solo work, the venue types built for one person and the catch on each, how to book a solo table at a fancy place, and the two-minute check to run before you sit down."
 tag: eating-out
 date: 2026-10-24
+modified: 2026-12-13
 keywords: "eating alone at a restaurant, solo dining, dining alone, going to a bar alone, table for one"
 summary: >
   A practical guide to eating or drinking alone at a restaurant or bar: which
@@ -146,7 +147,9 @@ shows whether a place is open right now, how close it is to closing, and
 details like outdoor seating, so you can rule places out before you walk —
 with the same honest limit as any map data, that the details can be out of
 date. Whatever the check, the seat and how solo-friendly the room feels are
-judged from the door.
+judged from the door. More on [checking what is open near you right now](/find/restaurants-open-now-app/).
+
+![A venue detail screen showing an award badge, today's opening hours, the walking time and a directions button](/images/screenshots/en-US/05-VenueDetail.webp "Today's hours and the walking time on the venue screen, before you commit to the walk.")
 
 The point of the list is not to plan the evening. It is to make the visit a
 decision instead of a gamble.

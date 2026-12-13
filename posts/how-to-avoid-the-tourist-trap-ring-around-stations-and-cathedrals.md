@@ -5,6 +5,7 @@ lede: "You step out of the station or the cathedral and every door in sight has 
 excerpt: "Why the ring around every station and cathedral exists, how far it runs, the five signals that flag a place at the door, and the two-step walk to a place locals actually eat at."
 tag: city-guides
 date: 2026-10-17
+modified: 2026-12-13
 keywords: "tourist trap restaurants, avoid tourist traps, where to eat near a station, where to eat near a cathedral, tourist trap food"
 summary: >
   A field guide to the restaurant ring around stations and cathedrals: why
@@ -141,7 +142,10 @@ NearEats can show whether a place is open right now and what it offers —
 diet options, wheelchair access, a cash-only warning — which is useful for
 the check once you have walked out of the ring. The underlying data is
 crowd-sourced: excellent in dense cities, patchy elsewhere, occasionally out
-of date. It is a shortlist, not a guarantee.
+of date. It is a shortlist, not a guarantee. If nobody can agree on one of the places beyond the ring,
+a [random restaurant picker](/find/random-restaurant-picker-app/) ends the debate.
+
+![A map of a city centre with dozens of restaurant pins, dense areas collapsed into numbered clusters](/images/screenshots/en-US/01-MapClusters.webp "Every place nearby on one map, so you can see how far the next street really is.")
 
 ## The short version
 

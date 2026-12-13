@@ -5,6 +5,7 @@ lede: "Finding reliably halal food in an unfamiliar city is easier than you thin
 excerpt: "What a halal label actually covers and where it stops, the dishes that are safe by construction, the ones that need asking, and how to confirm before you order — no phrasebook required."
 tag: dietary
 date: 2026-08-07
+modified: 2026-12-13
 keywords: "halal food while travelling, finding halal restaurants abroad, halal abroad, eating halal in a new city, halal certification"
 summary: >
   A practical method for finding reliably halal food in a city you don't
@@ -187,7 +188,10 @@ wandering. It is a starting point, not the check itself — the certifying body
 and the sauce questions still have to be asked to a human. But for the step
 between "I'm hungry in an unfamiliar street" and "these are my three
 candidates," it does that job cleanly, and a manual street-walk or a phone
-call to a friend does the same.
+call to a friend does the same. More on [what a halal map tag does and doesn't mean](/find/halal-restaurant-finder-app/),
+and how it compares with a dedicated directory in [Zabihah and its alternatives](/compare/zabihah-alternative/).
+
+![The restaurant list showing a red Cash only warning badge ahead of the vegetarian, halal and dog-friendly badges on the same venue](/images/screenshots/en-US/07-Warnings.webp "A halal badge on the place card, next to a cash-only warning worth knowing first.")
 
 ## The short version
 
