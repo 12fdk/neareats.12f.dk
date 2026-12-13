@@ -41,6 +41,94 @@ NearEats is an iPhone app that finds places to eat and drink around you and show
 - No ads, and no paid placement: no venue can pay to appear higher in a list
 - No subscription
 
+## App pages
+
+What NearEats does for specific needs, and how it compares with other apps.
+
+### Find by need (https://neareats.12f.dk/find/)
+
+#### Bar finder app: bars and pubs near you, and how late they're open
+https://neareats.12f.dk/find/bar-finder-app/
+How the NearEats iPhone app finds bars, pubs and beer gardens nearby from OpenStreetMap and Apple Maps: open-now status with closing warnings, an Open late filter for places open past 22:00 or after midnight, Outdoor seating and Wheelchair accessible filters, text search over recorded features such as craft beer, cocktails, wine and real fires, and a red Cash only warning. Notes what the data cannot tell you, such as atmosphere and crowds.
+
+#### Cafe finder app: coffee shops near you with Wi-Fi and a seat outside
+https://neareats.12f.dk/find/cafe-finder-app/
+How the NearEats iPhone app finds cafes and coffee shops nearby: a Cafes category drawn from OpenStreetMap cafes, coffee shops and ice-cream places merged with Apple Maps, with one-tap Open now, Wi-Fi and Outdoor seating filters and text search for breakfast, brunch, takeaway, organic, fair trade and dog-friendly venues. Covers the network name shown on venue pages, the Siri shortcut, and the limits of crowd-mapped amenity data.
+
+#### Gluten-free restaurant finder app with no subscription
+https://neareats.12f.dk/find/gluten-free-restaurant-finder-app/
+How the NearEats iPhone app finds restaurants and cafes tagged gluten-free nearby by searching OpenStreetMap's diet:gluten_free tag, with open-now status and walking time. Explains that the tag shows gluten-free options exist but does not rate cross-contamination, dedicated fryers or coeliac safety, and compares it with Find Me Gluten Free, whose Premium tier costs $24.99 a year.
+
+#### Halal restaurant finder app for iPhone: halal food near you
+https://neareats.12f.dk/find/halal-restaurant-finder-app/
+How the NearEats iPhone app finds restaurants, cafes and bars tagged halal nearby: typing halal into its search box narrows the map and list to venues carrying OpenStreetMap's diet:halal tag, alongside open-now status and route-accurate walking time. Explains that the tag is a map record, not a certification, how to confirm a place on arrival, coverage limits, and how it differs from Zabihah's certificate-based HalalRank scores.
+
+#### Kosher restaurant finder app: kosher food near you on iPhone
+https://neareats.12f.dk/find/kosher-restaurant-finder-app/
+How the NearEats iPhone app finds restaurants, cafes and bars tagged kosher nearby by searching OpenStreetMap's diet:kosher tag, with weekly opening hours, open-now status and walking time. Explains that the tag does not record which hechsher or supervision applies, how to confirm a place, why the opening-hours view helps around Shabbat and holidays, and when a dedicated kosher directory is the better tool.
+
+#### Late night food near me: find what's still open after 22:00
+https://neareats.12f.dk/find/late-night-food-app/
+How the NearEats iPhone app finds food late at night: an Open late filter that keeps venues whose OpenStreetMap hours close at or after 22:00 or run past midnight, combined with the Open now filter for what is serving at this moment, across restaurants (including fast food), cafes and bars. Explains why the two filters should be used together, the kitchen-close problem, and the practical late-night checks.
+
+#### Random restaurant picker near me: one tap when nobody can decide
+https://neareats.12f.dk/find/random-restaurant-picker-app/
+How the Surprise me button in the NearEats iPhone app picks a random restaurant, cafe or bar nearby: a weighted random draw over the currently displayed list, so it respects search text and filters such as vegan, open late or wheelchair accessible, with open-now venues weighted six times as heavily as closed ones and unknown hours in between. Explains how to use it to break decision fatigue in a group.
+
+#### A restaurant finder app for travel: where to eat when you just landed
+https://neareats.12f.dk/find/restaurant-finder-app-for-travel/
+How the NearEats iPhone app helps travellers find somewhere to eat in an unfamiliar city: restaurants, cafes and bars from OpenStreetMap and Apple Maps merged into one map and list, open-now status, walking estimates with a route-accurate walking time (and a transit time for places over about 2 km away) on each venue, search radii of 1 to 25 km, a 30-day on-device cache for weak connections, 49 languages and no account.
+
+#### A restaurant finder app without ads, accounts or a subscription
+https://neareats.12f.dk/find/restaurant-finder-app-without-ads/
+Explains the business model of the NearEats iPhone app: a one-time $1.99 purchase with no ads, no paid placement, no account, no subscription and no in-app purchases, and no data sold. Notes that the app does use product analytics, described in its privacy policy. Compares the model with Yelp, Find Me Gluten Free, the Michelin Guide app and Beli using their App Store listings as of December 2026.
+
+#### Restaurants open now near me: an app that says when they close
+https://neareats.12f.dk/find/restaurants-open-now-app/
+How the NearEats iPhone app answers 'what is open near me right now': an Open now filter computed live from each venue's OpenStreetMap opening_hours, a 'Closes in N min' warning in the last hour before closing, the next opening time for closed venues, and public-holiday rules. Also covers the limits of opening-hours data: kitchen close versus door close, stale hours, the device-timezone caveat, and venues with no hours recorded.
+
+#### Vegan restaurant finder app for iPhone, without the review feed
+https://neareats.12f.dk/find/vegan-restaurant-finder-app/
+How the NearEats iPhone app finds restaurants, cafes and bars with vegan options nearby: a one-tap Vegan filter over OpenStreetMap's diet:vegan tag, combined with open-now status and walking time. Explains what the vegan badge does and does not mean (it includes places with limited vegan options, not only fully vegan venues), the coverage limits of crowd-mapped data, and how it compares with HappyCow and Google Maps.
+
+#### Wheelchair accessible restaurant finder app for iPhone
+https://neareats.12f.dk/find/wheelchair-accessible-restaurant-finder-app/
+How the NearEats iPhone app finds wheelchair accessible restaurants, cafes and bars: a one-tap Wheelchair filter over OpenStreetMap's wheelchair tag, a red warning on places mapped as not accessible, accessible-toilet badges and free-text access notes when mapped. Covers what the yes, limited and no values mean, the limits of crowd-mapped access data, and the Wheelmap and AccessNow alternatives.
+
+### Compare (https://neareats.12f.dk/compare/)
+
+#### Is Find Me Gluten Free Premium worth $24.99 a year?
+https://neareats.12f.dk/compare/find-me-gluten-free-alternative/
+A cost and feature comparison of Find Me Gluten Free Premium and NearEats in December 2026. Find Me Gluten Free is free to download with ads; Premium costs $24.99 per year (a $39.99 family plan is sold on its website) and adds coeliac-specific filters such as Most Celiac Friendly and Dedicated Fryer. NearEats costs $1.99 once and shows OpenStreetMap gluten-free tags alongside open-now status and walking time, but has no coeliac-safety data. Includes a three-year cost table and guidance on who needs which app.
+
+#### Foursquare City Guide is gone: what replaces it for finding food
+https://neareats.12f.dk/compare/foursquare-city-guide-alternative/
+Explains the Foursquare City Guide shutdown (mobile app 15 December 2024, web 28 April 2025) and maps what users relied on it for — nearby places by category, tips, check-ins, a record of where they had been — to the apps that cover each part today: Swarm, Google Maps, Apple Maps, Yelp, Beli and NearEats, with prices, account requirements and trade-offs as of December 2026.
+
+#### Google Maps vs NearEats for finding a restaurant near you
+https://neareats.12f.dk/compare/google-maps-vs-neareats/
+A comparison of Google Maps and the NearEats iPhone app for finding somewhere to eat nearby. Google Maps wins on coverage, reviews, photos and broad accessibility attributes in some countries; NearEats offers one-tap Vegan, Open now, Open late and Wheelchair filters, search for halal, kosher, gluten-free and cash-only places, warning badges, no sponsored results and no account, for a one-time $1.99. Explains when each is the better choice.
+
+#### HappyCow app price in 2026, and a $1.99 alternative
+https://neareats.12f.dk/compare/happycow-alternative/
+A comparison of the HappyCow vegan restaurant app and NearEats in December 2026. HappyCow costs $4.99 one-time on the US App Store (the Android app is free with ads) and offers a large community database of vegan and vegetarian listings with reviews and photos. NearEats costs $1.99 once and shows restaurants, cafes and bars with a Vegan filter from OpenStreetMap data, open-now status and walking time, without reviews. Covers price, features, recent ownership changes and which app suits which situation.
+
+#### A Tripadvisor alternative for finding where to eat right now
+https://neareats.12f.dk/compare/tripadvisor-alternative/
+Compares Tripadvisor with the NearEats iPhone app for choosing a restaurant while travelling. Tripadvisor offers user reviews, AI review summaries and booking through TheFork, at no charge; its Plus subscription closed in March 2024. NearEats is a one-time $1.99 directory without reviews that shows open now status, diet and accessibility details, cash-only warnings and walking time. Explains when each is the better choice.
+
+#### Wheelmap app on iPhone: what still works, and an alternative
+https://neareats.12f.dk/compare/wheelmap-alternative/
+Compares the Wheelmap iPhone app (last iOS release v5.1.0, April 2021; active development moved to the wheelmap.org web app) with NearEats for finding wheelchair-accessible places to eat. Both read OpenStreetMap's wheelchair tags, so Wheelmap contributions appear in NearEats. Explains how NearEats maps wheelchair=yes, limited and no to badges and warnings, where Wheelmap remains the better tool, and AccessNow as a review-based alternative.
+
+#### A Yelp alternative for iPhone: facts instead of reviews
+https://neareats.12f.dk/compare/yelp-alternative/
+A comparison of Yelp and its alternatives for finding a place to eat, as of December 2026. Yelp is free and ad-funded, with sponsored results and an automated review filter (in 2025, 70% of submitted reviews were recommended, 17% not recommended and 11% removed, per Yelp's Trust and Safety Report). NearEats is a $1.99 one-time iPhone directory without reviews, ads or an account, showing open-now status, diet tags, accessibility and walking time. Also covers Google Maps, Apple Maps, Tripadvisor and the closed Foursquare City Guide.
+
+#### Zabihah alternative: halal food near you, with what's open now
+https://neareats.12f.dk/compare/zabihah-alternative/
+A comparison of the Zabihah halal food app and NearEats, December 2026. Zabihah is free with no in-app purchases listed, offers HalalRank 0–100 confidence scores built from certificates, supplier evidence and user submissions, plus prayer spaces and a video feed. NearEats costs $1.99 once and shows the OpenStreetMap halal tag together with open-now status, walking time, accessibility and other diet tags, without halal certification data. Explains which app suits strict halal checks and which suits a mixed group.
+
 ## Blog
 
 The NearEats blog publishes practical guidance on finding somewhere good to eat — city guides, eating out with dietary requirements, and travel — at https://neareats.12f.dk/blog/ (RSS feed: https://neareats.12f.dk/feed.xml). Posts are tagged `city-guides`, `eating-out`, `dietary` or `travel-tips`.

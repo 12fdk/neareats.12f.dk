@@ -127,6 +127,9 @@ CLAUDE.md             this file — what the project is and the rules
 DESIGN.md             the design system: tokens, components, page anatomy
 index.html            landing page
 posts/<slug>.md       BLOG SOURCE OF TRUTH — frontmatter + markdown, one per post
+pages/<section>/<slug>.md  LANDING PAGES — /find/<slug>/ (app-for-a-need) and
+                      /compare/<slug>/ (competitor price/alternative pages)
+find/ compare/        GENERATED from pages/ by tools/build.py (pages + hubs) — never hand-edit
 prompt.md             the brief the automated blog job follows
 blog/index.html       GENERATED from posts/ by tools/build.py
 blog/<slug>/index.html GENERATED — never hand-edit
@@ -196,6 +199,27 @@ them in place.
 
 Tags (edit `TAGS` in `build.py` to change the set): `city-guides`,
 `eating-out`, `dietary`, `travel-tips`.
+
+### Landing pages — `pages/<section>/<slug>.md`
+
+Added 2026-12-13 (issue #45) after GSC showed every URL "Crawled – currently not
+indexed" while travel-stories' competitor price/comparison pages on the same
+domain earn tens of thousands of impressions. Unlike posts they are *about the
+app*, so there is no nudge budget — but the bar is higher, not lower:
+
+- Every app claim is checked against the shipped code (filter chips are
+  open now, open late, outdoor, vegan, Wi-Fi, wheelchair, cuisine; halal,
+  kosher, gluten-free, dairy-free work through the search box; OSM
+  `yes`/`only`/`limited` all count as yes; awards come from Wikidata only).
+- Competitor facts carry a date and a named source; anything unverified is left
+  out. Say where the competitor is the better pick.
+- Required frontmatter: `title description lede excerpt summary keywords date
+  card screenshot screenshotAlt`, ≥3 FAQ, ≥600 words; `related:` takes
+  `find/…`, `compare/…` or `blog/…` refs. Covers:
+  `python3 tools/make-cover.py <slug> "<card>" <section> images/pages`.
+- Markdown tables are supported; an image under `/images/screenshots/` renders
+  in a phone frame. Section names and hub copy live in `SECTIONS` in build.py.
+- Competitor prices go stale: re-check them every quarter and bump `modified`.
 
 ### The brief lives in `prompt.md`
 

@@ -7,7 +7,9 @@ self-contained. This is the fallback for when ComfyUI is unavailable; the
 weekly job normally generates a photograph instead. build.py expects the
 result at images/blog/<slug>.png.
 
-    python3 tools/make-cover.py <slug> "<Title>" <tag>
+    python3 tools/make-cover.py <slug> "<Title>" <tag> [<out-dir>]
+
+<out-dir> defaults to images/blog; landing pages use images/pages.
 
 Needs Pillow (pip install Pillow). Fonts are bundled in tools/fonts/.
 """
@@ -48,10 +50,11 @@ def wrap(draw, text, font, max_w):
 
 
 def main():
-    if len(sys.argv) != 4:
-        print("usage: make-cover.py <slug> \"<Title>\" <tag>", file=sys.stderr)
+    if len(sys.argv) not in (4, 5):
+        print("usage: make-cover.py <slug> \"<Title>\" <tag> [<out-dir>]", file=sys.stderr)
         return 1
     slug, title, tag = sys.argv[1], sys.argv[2], sys.argv[3]
+    out_dir = ROOT / (sys.argv[4] if len(sys.argv) == 5 else "images/blog")
 
     bg = Image.new("RGB", (W, H))
     px = bg.load()
@@ -92,7 +95,7 @@ def main():
     bg.alpha_composite(icon, (pad, H - 110))
     draw.text((pad + 76, H - 98), "NearEats", font=bold(44), fill=INK)
 
-    out = ROOT / "images" / "blog" / f"{slug}.png"
+    out = out_dir / f"{slug}.png"
     out.parent.mkdir(parents=True, exist_ok=True)
     bg.convert("RGB").save(out, "PNG")
     print(f"wrote {out.relative_to(ROOT)}")
