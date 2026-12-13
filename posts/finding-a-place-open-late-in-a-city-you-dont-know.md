@@ -5,6 +5,7 @@ lede: "It is 22:30, the flight was long, and every restaurant within walking dis
 excerpt: "Kitchen close and door close are two clocks, the venue types that stay open past midnight, and the ten-minute check that tells you before you walk."
 tag: eating-out
 date: 2026-07-29
+modified: 2026-12-13
 keywords: "restaurants open late, late night food, where to eat late in a new city, open now, finding a restaurant after dark"
 summary: >
   A practical method for eating out late in a city you do not know: how
@@ -117,7 +118,7 @@ that is open. Three methods, in order of effort:
    caveat: every one of them is reading crowd-sourced or owner-reported
    hours, and the "open" badge is a claim, not a confirmation. It
    filters out the 21:00 closers with high reliability and cannot
-   confirm the 22:45 kitchen fire.
+   confirm the 22:45 kitchen fire. How the [open-late filter works, and where it falls short](/find/late-night-food-app/).
 2. **The phone call.** In a city where the language is not yours, this
    is the one where you need a phrasebook or a translation app: the
    kitchen question, not the door question. "Is the kitchen still open?"
@@ -128,6 +129,8 @@ that is open. Three methods, in order of effort:
    their knowledge is live in a way no dataset is. When you are
    genuinely stuck, the cheapest, fastest, most accurate source in the
    room is the human one.
+
+![The restaurant list with the Open late filter active, narrowing it to venues still serving, each showing its status and walking time](/images/screenshots/en-US/09-OpenLate.webp "The Open late filter narrows the list to places still serving, with status and walking time.")
 
 None of these requires the others. In your own city you will skip all
 three and just know. In a city you are visiting once, the app check

@@ -5,6 +5,7 @@ lede: "A restaurant can be open, welcoming and fully booked — and still be the
 excerpt: "The threshold, the door width, the gap under the table and the toilet: the four things to check before you set off, the one number to look up first, and what to say when the answer is no."
 tag: dietary
 date: 2026-07-25
+modified: 2026-12-13
 keywords: "wheelchair access restaurants, accessible restaurant, step-free restaurant, accessible toilet, wheelchair friendly cafe"
 summary: >
   A practical checklist for someone who uses a wheelchair (or is choosing a
@@ -125,11 +126,14 @@ reopened.
 
 Treat any online "wheelchair accessible" label the way you would treat any
 unverified claim: as a shortlist, not a guarantee. The two-minute call
-settles the rest. If you have a map app with an accessibility filter — the
-one built into your phone's maps, or one like NearEats that carries
+settles the rest. If you have a map app with accessibility information — the
+accessibility details in Google Maps, or one like NearEats that carries
 wheelchair-access details for many venues — it is worth using as the starting
 point, but it is not the end of the check. The label is the beginning of the
-conversation, not the answer.
+conversation, not the answer. How [a wheelchair filter built on OpenStreetMap](/find/wheelchair-accessible-restaurant-finder-app/) reads the tags,
+and why [Wheelmap's ratings end up in the same data](/compare/wheelmap-alternative/).
+
+![A venue's features list: vegan, halal, gluten-free and organic diet badges, family-friendly, outdoor seating, Wi-Fi and wheelchair accessible](/images/screenshots/en-US/06-Amenities.webp "A wheelchair-accessible badge on a venue: the start of the conversation, not the answer.")
 
 ## What to do when the answer is no
 

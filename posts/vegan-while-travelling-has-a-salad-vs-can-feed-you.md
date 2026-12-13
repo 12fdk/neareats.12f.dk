@@ -5,6 +5,7 @@ lede: "You find one vegan-flagged item on the menu — a side salad, or fries. T
 excerpt: "Vegan abroad fails less when you read the menu for a full plant-based main, not a salad. Venue types, hidden animal products, and the one question that settles it."
 tag: dietary
 date: 2026-10-31
+modified: 2026-12-13
 keywords: "vegan while travelling, finding vegan food in a new city, vegan restaurants abroad, hidden animal products, vegan options on a menu"
 summary: >
   A practical guide for eating vegan in an unfamiliar city: how to read a
@@ -132,7 +133,10 @@ its OpenStreetMap and Apple Maps data, and whether the place is open now, before
 you set off. Read the tags as an indicator, not a guarantee — they are only as
 current as their source data, and OpenStreetMap is crowd-mapped, excellent in
 dense cities and patchy elsewhere, and occasionally out of date. The menu and a
-phone call still settle it.
+phone call still settle it. See [how the vegan filter reads those tags](/find/vegan-restaurant-finder-app/), and how a
+dedicated guide compares in [HappyCow's price and alternatives](/compare/happycow-alternative/).
+
+![A venue's features list: vegan, halal, gluten-free and organic diet badges, family-friendly, outdoor seating, Wi-Fi and wheelchair accessible](/images/screenshots/en-US/06-Amenities.webp "Vegan and vegetarian badges on a venue — an indicator, then the menu settles it.")
 
 ## The honest limit
 

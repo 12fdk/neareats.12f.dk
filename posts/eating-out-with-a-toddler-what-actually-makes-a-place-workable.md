@@ -5,6 +5,7 @@ lede: "The high chair is a red herring. A restaurant fails a toddler for reasons
 excerpt: "Why the high chair is a red herring, the menu words that decide whether a kitchen can feed a two-year-old, the two-sentence phone script, and what to check before you walk over the threshold."
 tag: eating-out
 date: 2026-09-01
+modified: 2026-12-13
 keywords: "eating out with a toddler, toddler friendly restaurants, family friendly restaurant, restaurants with kids, where to eat with a small child"
 summary: >
   A practical guide to picking a restaurant that will actually work with a
@@ -133,7 +134,10 @@ A map app is the natural tool for this pass, and NearEats is one such app — it
 shows the family-friendly and accessibility flags on the place card, so you can
 shortlist the venues that have bothered to record the details before you walk
 over and confirm the rest by phone. It is one way to do the first pass; the
-phone call is still the one that settles it.
+phone call is still the one that settles it. If you are pushing a buggy, the same step-free details help — see
+[finding step-free places to eat](/find/wheelchair-accessible-restaurant-finder-app/).
+
+![A venue's features list: vegan, halal, gluten-free and organic diet badges, family-friendly, outdoor seating, Wi-Fi and wheelchair accessible](/images/screenshots/en-US/06-Amenities.webp "Family-friendly, outdoor seating and step-free access as badges on a venue.")
 
 ## The short version
 

@@ -6,6 +6,7 @@ lede: "You are in a city where every other street corner sells coffee in a paper
 excerpt: "How to spot the good coffee places in a city drowning in chains — the tells at the door, the words on the menu, and the two street patterns that reliably point at the real ones."
 tag: eating-out
 date: 2026-08-02
+modified: 2026-12-13
 keywords: "find good coffee, coffee in a new city, independent coffee shops, specialty coffee, coffee without chains"
 summary: >
   Practical guidance for finding genuinely good coffee in a city with lots of
@@ -107,7 +108,9 @@ way: keep a mental note of the ones that were good, and walk the same streets
 again. A map app is useful for the first pass — NearEats is one such app, and
 it will show the cafes and coffee shops near you with enough detail to decide
 before you walk over — but the second pass is the one that turns a city into
-a place you have coffee habits in.
+a place you have coffee habits in. For the first pass, here is [how to filter cafes by Wi-Fi, outdoor seating and hours](/find/cafe-finder-app/).
+
+![A list of fourteen restaurants nearby, each card showing open-now status, cuisine, diet badges and walking time](/images/screenshots/en-US/02-MainList.webp "The first pass: what is near, what is open, and how far the walk is.")
 
 Also worth saying: the chain is not the enemy. A well-run chain location in a
 city you do not know is a reliable floor — the coffee is consistent, the

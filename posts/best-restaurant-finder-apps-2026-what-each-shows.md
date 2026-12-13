@@ -6,6 +6,7 @@ lede: "Every restaurant app answers the same question from a different seat. The
 excerpt: "Google Maps, Apple Maps, Yelp and TripAdvisor all find the restaurant. What decides where you actually eat is a smaller set of facts: open now, diet options, a step, cash. The gap each one leaves."
 tag: travel-tips
 date: 2026-10-10
+modified: 2026-12-13
 keywords: "restaurant finder apps, best restaurant app, Google Maps vs Apple Maps, Yelp vs TripAdvisor, OpenStreetMap restaurants"
 summary: >
   A comparison of the restaurant-finding tools most people already have: Google
@@ -140,7 +141,11 @@ Pick by the question, not by habit.
   reviews and no user photos, because no open source provides those honestly.
   It shows whether a place is open right now, its diet options, wheelchair
   access and accessible toilets, and red badges for the two things that ruin a
-  visit: cash only, and not wheelchair accessible.
+  visit: cash only, and not wheelchair accessible. There are side-by-side write-ups against
+  [Google Maps](/compare/google-maps-vs-neareats/), [Yelp](/compare/yelp-alternative/)
+  and [Tripadvisor](/compare/tripadvisor-alternative/).
+
+![A list of fourteen restaurants nearby, each card showing open-now status, cuisine, diet badges and walking time](/images/screenshots/en-US/02-MainList.webp "A directory-style list: status, cuisine, diet badges and walking time, no star ratings.")
 
 The honest version of the comparison is not that one of these is the best. It
 is that they are answering different questions, and the review tools — the
