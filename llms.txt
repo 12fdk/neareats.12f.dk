@@ -41,6 +41,8 @@ NearEats is an iPhone app that finds places to eat and drink around you and show
 - No ads, and no paid placement: no venue can pay to appear higher in a list
 - No subscription
 
+## App pages
+
 ## Blog
 
 Practical guidance on finding somewhere good to eat, published at https://neareats.12f.dk/blog/ (RSS: https://neareats.12f.dk/feed.xml).

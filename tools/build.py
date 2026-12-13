@@ -34,6 +34,35 @@ ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "posts"
 BLOG_DIR = ROOT / "blog"
 TEMPLATE = Path(__file__).resolve().parent / "templates" / "post.html"
+PAGES_DIR = ROOT / "pages"
+PAGE_TEMPLATE = Path(__file__).resolve().parent / "templates" / "page.html"
+HUB_TEMPLATE = Path(__file__).resolve().parent / "templates" / "hub.html"
+SCREENSHOTS = ROOT / "images" / "screenshots" / "en-US"
+MIN_PAGE_WORDS = 600
+
+# Landing pages: pages/<section>/<slug>.md -> /<section>/<slug>/. Unlike blog
+# posts they are ABOUT the app, so there is no nudge budget — but every claim
+# still has to be true of the shipped app (see CLAUDE.md).
+SECTIONS = {
+    "find": {
+        "name": "Find by need",
+        "title": "Find a place to eat by what you need",
+        "metaTitle": "Restaurant Finder App by Need: Vegan, Halal, Open Late | NearEats",
+        "description": "One iPhone app for vegan, halal, kosher, gluten-free, step-free and open-late "
+                       "restaurants, cafes and bars near you. $1.99 once, no ads, no account.",
+        "lede": "Vegan, halal, kosher, gluten-free, step-free, open late — what NearEats can tell "
+                "you before you walk, and how to find it in the app.",
+    },
+    "compare": {
+        "name": "Compare",
+        "title": "NearEats compared with other food apps",
+        "metaTitle": "NearEats vs HappyCow, Yelp, Google Maps & More: Food App Comparisons",
+        "description": "How NearEats compares with HappyCow, Find Me Gluten Free, Yelp, Google Maps, "
+                       "Tripadvisor and Zabihah: prices, ads, accounts and what each shows.",
+        "lede": "Prices, ads, accounts and what each app actually shows — checked, sourced and "
+                "honest about where the other app is the better pick.",
+    },
+}
 
 SITE = "https://neareats.12f.dk"
 TAGS = {"city-guides", "eating-out", "dietary", "travel-tips"}
@@ -192,6 +221,15 @@ def markdown_to_html(md: str, where: str) -> tuple[str, list[str]]:
             if not alt.strip():
                 raise BuildError(f"{where}: image {src} has no alt text")
             images.append(src)
+            if src.startswith("/images/screenshots/"):          # app screen in a phone frame
+                fig = ['<figure class="post-figure post-figure--phone">',
+                       f'  <div class="phone"><img src="{src}" alt="{html.escape(alt, quote=True)}" '
+                       f'width="640" height="1391" loading="lazy" decoding="async"></div>']
+                if caption:
+                    fig.append(f"  <figcaption>{inline(caption)}</figcaption>")
+                fig.append("</figure>")
+                parts.append("\n".join(fig))
+                continue
             fig = [f'<figure class="post-figure">',
                    f'  <img src="{src}" alt="{html.escape(alt, quote=True)}" '
                    f'width="1200" height="675" loading="lazy" decoding="async">']
@@ -199,6 +237,8 @@ def markdown_to_html(md: str, where: str) -> tuple[str, list[str]]:
                 fig.append(f"  <figcaption>{inline(caption)}</figcaption>")
             fig.append("</figure>")
             parts.append("\n".join(fig))
+        elif first.startswith("|") and len(lines) >= 2 and re.fullmatch(r"\|?[\s:|-]+\|?", lines[1].strip()):
+            parts.append(_table(lines, where))
         elif first.startswith("> "):
             inner = "\n".join(ln.strip()[2:] if ln.strip().startswith("> ")
                               else ln.strip().lstrip(">").strip() for ln in lines)
@@ -226,6 +266,23 @@ def markdown_to_html(md: str, where: str) -> tuple[str, list[str]]:
             parts.append(f"<p>{inline(' '.join(ln.strip() for ln in lines))}</p>")
 
     return "\n\n".join(parts), images
+
+
+def _table(lines: list[str], where: str) -> str:
+    """A GitHub-style pipe table: header row, separator row, body rows."""
+    def cells(ln: str) -> list[str]:
+        return [c.strip() for c in ln.strip().strip("|").split("|")]
+    head = cells(lines[0])
+    rows = [cells(ln) for ln in lines[2:] if ln.strip()]
+    for r in rows:
+        if len(r) != len(head):
+            raise BuildError(f"{where}: table row {r[0][:30]!r} has {len(r)} cells, "
+                             f"the header has {len(head)}")
+    th = "".join(f'<th scope="col">{inline(c)}</th>' for c in head)
+    body = "\n".join("    <tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>"
+                     for r in rows)
+    return (f'<div class="table-wrap">\n<table>\n  <thead><tr>{th}</tr></thead>\n'
+            f"  <tbody>\n{body}\n  </tbody>\n</table>\n</div>")
 
 
 def _list_items(lines: list[str], marker: str, where: str) -> list[str]:
@@ -360,6 +417,9 @@ def load_posts() -> list[Post]:
     return live
 
 
+PAGE_PATHS: set[str] = set()   # filled in main() so posts may link to landing pages
+
+
 def validate_references(posts: list[Post]) -> list[str]:
     """Cross-post checks: images on disk, related slugs, internal links."""
     problems: list[str] = []
@@ -387,7 +447,8 @@ def validate_references(posts: list[Post]) -> list[str]:
             m = re.fullmatch(r"/blog/([a-z0-9-]+)/", href)
             if m and m.group(1) not in slugs:
                 problems.append(f"{p.where}: links to /blog/{m.group(1)}/ which does not exist")
-            elif not m and href != "/" and not (ROOT / href.lstrip("/").split("#")[0]).exists():
+            elif (not m and href != "/" and href.split("#")[0] not in PAGE_PATHS
+                  and not (ROOT / href.lstrip("/").split("#")[0]).exists()):
                 problems.append(f"{p.where}: links to {href} which is not a file in this site")
             if m and m.group(1) in slugs and m.group(1) != p.slug:
                 internal_links += 1
@@ -409,6 +470,264 @@ def validate_references(posts: list[Post]) -> list[str]:
             problems.append(f"{p.where}: hero: true needs coverAlt — the image is shown in the "
                             f"article and screen readers read that text aloud")
     return problems
+
+
+# --- landing pages ---------------------------------------------------------
+
+PAGE_REQUIRED = ["title", "description", "lede", "excerpt", "summary", "keywords", "date",
+                 "card", "screenshot", "screenshotAlt"]
+
+
+class Page:
+    """A landing page: pages/<section>/<slug>.md -> /<section>/<slug>/."""
+
+    def __init__(self, path: Path):
+        self.section = path.parent.name
+        self.slug = path.stem
+        self.where = f"pages/{self.section}/{path.name}"
+        where = self.where
+        if self.section not in SECTIONS:
+            raise BuildError(f"{where}: section {self.section!r} is not one of {sorted(SECTIONS)}")
+        meta, body_md = parse_frontmatter(path.read_text(encoding="utf-8"), where)
+        self.draft = bool(meta.get("draft", False))
+        missing = [k for k in PAGE_REQUIRED if not str(meta.get(k, "")).strip()]
+        if missing:
+            raise BuildError(f"{where}: missing frontmatter field(s): {', '.join(missing)}")
+        self.title = str(meta["title"]).strip()
+        self.description = str(meta["description"]).strip()
+        self.lede = str(meta["lede"]).strip()
+        self.excerpt = str(meta["excerpt"]).strip()
+        self.summary = str(meta["summary"]).strip()
+        self.keywords = str(meta["keywords"]).strip()
+        self.card = str(meta["card"]).strip()
+        self.screenshot = str(meta["screenshot"]).strip()
+        self.screenshot_alt = str(meta["screenshotAlt"]).strip()
+        self.meta_title = str(meta.get("metaTitle") or f"{self.title} | NearEats").strip()
+        self.related = [str(r).strip() for r in (meta.get("related") or [])]
+        self.faq = [f for f in (meta.get("faq") or []) if isinstance(f, dict)]
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", self.slug):
+            raise BuildError(f"{where}: filename must be a lowercase-kebab slug")
+        try:
+            self.date = datetime.strptime(str(meta["date"]).strip(), "%Y-%m-%d").date()
+            self.modified = datetime.strptime(str(meta.get("modified") or meta["date"]).strip(),
+                                              "%Y-%m-%d").date()
+        except ValueError:
+            raise BuildError(f"{where}: date/modified must be YYYY-MM-DD")
+        if len(self.title) > MAX_TITLE:
+            raise BuildError(f"{where}: title is {len(self.title)} chars, max {MAX_TITLE}")
+        if len(self.meta_title) > 75:
+            raise BuildError(f"{where}: metaTitle is {len(self.meta_title)} chars, max 75")
+        if len(self.description) > MAX_DESCRIPTION:
+            raise BuildError(f"{where}: description is {len(self.description)} chars, "
+                             f"max {MAX_DESCRIPTION}")
+        if len(self.excerpt) > MAX_EXCERPT:
+            raise BuildError(f"{where}: excerpt is {len(self.excerpt)} chars, max {MAX_EXCERPT}")
+        if not (SCREENSHOTS / self.screenshot).exists():
+            raise BuildError(f"{where}: screenshot {self.screenshot!r} is not in "
+                             f"images/screenshots/en-US/")
+        for f in self.faq:
+            if set(f) != {"question", "answer"} or any('"' in str(v) for v in f.values()):
+                raise BuildError(f"{where}: faq entries need exactly question/answer and no "
+                                 f"straight double-quotes")
+        self.body_html, self.images = markdown_to_html(body_md, where)
+        self.word_count = len(re.findall(r"\b[\w'’-]+\b",
+                                         re.sub(r"<[^>]+>", " ", self.body_html)))
+
+    @property
+    def path(self) -> str:
+        return f"/{self.section}/{self.slug}/"
+
+    @property
+    def url(self) -> str:
+        return f"{SITE}{self.path}"
+
+    @property
+    def cover(self) -> str:
+        return f"/images/pages/{self.slug}.png"
+
+
+def load_pages() -> list[Page]:
+    if not PAGES_DIR.is_dir():
+        return []
+    pages = [Page(p) for p in sorted(PAGES_DIR.glob("*/*.md"))]
+    live = [p for p in pages if not p.draft]
+    seen: dict[str, str] = {}
+    for p in live:
+        if p.slug in seen:
+            raise BuildError(f"{p.where}: slug already used by {seen[p.slug]}")
+        seen[p.slug] = p.where
+    return live
+
+
+def link_targets(posts: list[Post], pages: list[Page]) -> dict[str, tuple[str, str]]:
+    """Every in-site path a page may link to or list as related: path -> (label, blurb)."""
+    out = {f"/blog/{p.slug}/": (p.title, p.excerpt) for p in posts}
+    out.update({p.path: (p.card, p.excerpt) for p in pages})
+    out.update({f"/{s}/": (cfg["title"], cfg["lede"]) for s, cfg in SECTIONS.items()})
+    return out
+
+
+def validate_pages(pages: list[Page], posts: list[Post]) -> list[str]:
+    problems: list[str] = []
+    targets = link_targets(posts, pages)
+    for p in pages:
+        if not (ROOT / p.cover.lstrip("/")).exists():
+            problems.append(f"{p.where}: cover {p.cover} does not exist — run "
+                            f"tools/make-cover.py {p.slug} \"<Title>\" {p.section} images/pages")
+        for src in p.images:
+            if src.startswith("/") and not (ROOT / src.lstrip("/")).exists():
+                problems.append(f"{p.where}: inline image {src} does not exist")
+        for ref in p.related:
+            if f"/{ref.strip('/')}/" not in targets:
+                problems.append(f"{p.where}: related {ref!r} is not a page or post")
+        for href in re.findall(r'href="([^"]*)"', p.body_html):
+            if href.startswith(("#", "mailto:", "https://", "http://")):
+                continue
+            path = href.split("#")[0]
+            local = ROOT / path.lstrip("/")
+            if (path not in targets and path != "/" and not local.is_file()
+                    and not (local / "index.html").is_file()):
+                problems.append(f"{p.where}: links to {href} which does not exist")
+        if p.word_count < MIN_PAGE_WORDS:
+            problems.append(f"{p.where}: only {p.word_count} words (minimum {MIN_PAGE_WORDS})")
+        if len(p.faq) < 3:
+            problems.append(f"{p.where}: needs at least 3 FAQ entries (FAQPage schema)")
+        # The app is paid upfront: no wording that calls NearEats itself free.
+        text = re.sub(r"<[^>]+>", " ", p.body_html + " " + p.lede + " " + p.description)
+        for m in re.finditer(r"[^.]*\bNearEats\b[^.]*\b(free to download|for free|free app|"
+                             r"100% free|no cost)\b[^.]*", text, re.I):
+            problems.append(f"{p.where}: may call NearEats free: {m.group(0).strip()[:90]!r}")
+    return problems
+
+
+def render_page(p: Page, pages: list[Page], posts: list[Post], template: str) -> str:
+    targets = link_targets(posts, pages)
+    refs = [f"/{r.strip('/')}/" for r in p.related]
+    for q in pages:                                  # pad with same-section siblings
+        if len(refs) >= 6:
+            break
+        if q.section == p.section and q.path != p.path and q.path not in refs:
+            refs.append(q.path)
+    links = "\n".join(
+        f'            <li><a href="{r}">{attr(targets[r][0])}<span>{inline(targets[r][1])}</span></a></li>'
+        for r in refs[:6])
+    cfg = SECTIONS[p.section]
+    values = {
+        "META_TITLE": attr(p.meta_title),
+        "DESCRIPTION": attr(p.description),
+        "URL": p.url,
+        "SITE": SITE,
+        "COVER": p.cover,
+        "OG_TITLE": attr(p.title),
+        "OG_DESCRIPTION": attr(p.description),
+        "TWITTER_DESCRIPTION": attr(p.description),
+        "DATE": p.date.isoformat(),
+        "DATE_MODIFIED": p.modified.isoformat(),
+        "DATE_MODIFIED_LONG": f"{p.modified.day} {MONTHS[p.modified.month - 1]} {p.modified.year}",
+        "SECTION": p.section,
+        "SECTION_NAME": cfg["name"],
+        "JSON_SECTION_NAME": json.dumps(cfg["name"]),
+        "SLUG": p.slug,
+        "TITLE": attr(p.title),
+        "LEDE": inline(p.lede),
+        "SCREENSHOT": p.screenshot,
+        "SCREENSHOT_ALT": attr(p.screenshot_alt),
+        "JSON_TITLE": json.dumps(p.title, ensure_ascii=False),
+        "JSON_DESCRIPTION": json.dumps(p.description, ensure_ascii=False),
+        "JSON_KEYWORDS": json.dumps(p.keywords, ensure_ascii=False),
+        "BODY": indent(p.body_html, 10),
+        "FAQ_HTML": faq_html(p),
+        "FAQ_JSONLD": faq_jsonld(p),
+        "LINKS": links,
+    }
+    return fill(template, values)
+
+
+def render_hub(section: str, pages: list[Page], template: str) -> str:
+    cfg = SECTIONS[section]
+    mine = [p for p in pages if p.section == section]
+    cards = "\n\n".join(indent(f"""<article class="post-card fade-in">
+  <div class="post-card-body">
+    <h2><a href="{p.path}">{attr(p.card)}</a></h2>
+    <p>{inline(p.excerpt)}</p>
+    <span class="post-card-more">Read it →</span>
+  </div>
+</article>""", 10) for p in mine)
+    items = [{"@type": "ListItem", "position": i + 1, "url": p.url, "name": p.card}
+             for i, p in enumerate(mine)]
+    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
+                         "name": cfg["title"], "description": cfg["description"],
+                         "url": f"{SITE}/{section}/",
+                         "mainEntity": {"@type": "ItemList", "itemListElement": items}},
+                        indent=2, ensure_ascii=False)
+    values = {
+        "META_TITLE": attr(cfg["metaTitle"]),
+        "DESCRIPTION": attr(cfg["description"]),
+        "URL": f"{SITE}/{section}/",
+        "SITE": SITE,
+        "OG_TITLE": attr(cfg["title"]),
+        "OG_DESCRIPTION": attr(cfg["description"]),
+        "TWITTER_DESCRIPTION": attr(cfg["description"]),
+        "SECTION": section,
+        "SECTION_NAME": cfg["name"],
+        "SLUG": section,
+        "TITLE": attr(cfg["title"]),
+        "LEDE": inline(cfg["lede"]),
+        "CARDS": cards,
+        "HUB_JSONLD": '  <script type="application/ld+json">\n' + indent(jsonld, 2)
+                      + "\n  </script>",
+    }
+    return fill(template, values)
+
+
+def fill(template: str, values: dict[str, str]) -> str:
+    out = template
+    for key, value in values.items():
+        out = out.replace("{{" + key + "}}", value)
+    leftover = re.findall(r"\{\{[A-Z_]+\}\}", out)
+    if leftover:
+        raise BuildError(f"template placeholder(s) never filled: {sorted(set(leftover))}")
+    return out
+
+
+def build_pages_sitemap_region(pages: list[Page]) -> str:
+    rows = []
+    for section in SECTIONS:
+        mine = [p for p in pages if p.section == section]
+        if not mine:
+            continue
+        rows.append(f"""  <url>
+    <loc>{SITE}/{section}/</loc>
+    <lastmod>{max(p.modified for p in mine).isoformat()}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+""")
+        for p in mine:
+            rows.append(f"""  <url>
+    <loc>{p.url}</loc>
+    <lastmod>{p.modified.isoformat()}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+""")
+    return "".join(rows)
+
+
+def build_llms_pages_region(pages: list[Page], full: bool) -> str:
+    out = ["", "What NearEats does for specific needs, and how it compares with other apps.", ""]
+    for section, cfg in SECTIONS.items():
+        mine = [p for p in pages if p.section == section]
+        if not mine:
+            continue
+        out.append(f"### {cfg['name']} ({SITE}/{section}/)" if full else f"{cfg['name']}:")
+        for p in mine:
+            if full:
+                out.append(f"\n#### {p.title}\n{p.url}\n{p.summary}")
+            else:
+                out.append(f"- [{p.title}]({p.url}) — {p.summary.split('. ')[0].rstrip('.')}.")
+        out.append("")
+    return "\n".join(out) + "\n"
 
 
 # --- rendering -------------------------------------------------------------
@@ -692,11 +1011,14 @@ def main() -> int:
 
     try:
         posts = load_posts()
+        pages = load_pages()
     except BuildError as e:
         print(f"ERROR  {e}", file=sys.stderr)
         return 1
 
-    problems = validate_references(posts)
+    PAGE_PATHS.update(p.path for p in pages)
+    PAGE_PATHS.update(f"/{s}/" for s in SECTIONS if any(p.section == s for p in pages))
+    problems = validate_references(posts) + validate_pages(pages, posts)
     if problems:
         for p in problems:
             print(f"ERROR  {p}", file=sys.stderr)
@@ -708,6 +1030,26 @@ def main() -> int:
         for p in posts:
             write(BLOG_DIR / p.slug / "index.html", render_post(p, posts, template),
                   args.check, changed)
+        page_template = PAGE_TEMPLATE.read_text(encoding="utf-8")
+        hub_template = HUB_TEMPLATE.read_text(encoding="utf-8")
+        for p in pages:
+            write(ROOT / p.section / p.slug / "index.html",
+                  render_page(p, pages, posts, page_template), args.check, changed)
+        for section in SECTIONS:
+            if any(p.section == section for p in pages):
+                write(ROOT / section / "index.html", render_hub(section, pages, hub_template),
+                      args.check, changed)
+        write(ROOT / "sitemap.xml",
+              replace_region(ROOT / "sitemap.xml", "PAGES", build_pages_sitemap_region(pages)),
+              args.check, changed)
+        write(ROOT / "llms.txt",
+              replace_section(ROOT / "llms.txt", "## App pages",
+                              build_llms_pages_region(pages, full=False)),
+              args.check, changed)
+        write(ROOT / "llms-full.txt",
+              replace_section(ROOT / "llms-full.txt", "## App pages",
+                              build_llms_pages_region(pages, full=True)),
+              args.check, changed)
         write(ROOT / "feed.xml", build_feed(posts), args.check, changed)
         write(BLOG_DIR / "index.html",
               replace_region(BLOG_DIR / "index.html", "CARDS", build_blog_index_region(posts)),
@@ -731,6 +1073,13 @@ def main() -> int:
         print(f"ERROR  {e}", file=sys.stderr)
         return 1
 
+    for section in SECTIONS:
+        d = ROOT / section
+        if d.is_dir():
+            for sub in sorted(x.name for x in d.iterdir() if x.is_dir()):
+                if not any(p.section == section and p.slug == sub for p in pages):
+                    print(f"WARN   {section}/{sub}/ has no pages/{section}/{sub}.md — delete it")
+
     if BLOG_DIR.is_dir():
         stale = {d.name for d in BLOG_DIR.iterdir() if d.is_dir()} - {p.slug for p in posts}
         for slug in sorted(stale):
@@ -740,7 +1089,7 @@ def main() -> int:
     if changed:
         for rel in changed:
             print(f"  {verb}  {rel}")
-    print(f"BUILD OK — {len(posts)} post(s), {len(changed)} file(s) {verb}"
+    print(f"BUILD OK — {len(posts)} post(s), {len(pages)} page(s), {len(changed)} file(s) {verb}"
           + (" (check only)" if args.check else ""))
     return 0
 

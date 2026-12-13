@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{META_TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="author" content="Robert Jensen">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FFB025" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F0D0B" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6754101006">
+
+  <link rel="canonical" href="{{URL}}">
+
+  <meta property="og:title" content="{{OG_TITLE}}">
+  <meta property="og:description" content="{{OG_DESCRIPTION}}">
+  <meta property="og:image" content="{{SITE}}/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{URL}}">
+  <meta property="og:site_name" content="NearEats">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{OG_TITLE}}">
+  <meta name="twitter:description" content="{{TWITTER_DESCRIPTION}}">
+  <meta name="twitter:image" content="{{SITE}}/images/og-image.jpg">
+
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+  <link rel="alternate" type="application/rss+xml" title="NearEats Blog" href="/feed.xml">
+  <link rel="preconnect" href="https://umami.robert-jensen.dk" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the neareats.12f.dk production site. -->
+<script>
+(function(){var H="neareats.12f.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="cc5a74eb-0eb3-438f-894f-d32d250160bf";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+
+{{HUB_JSONLD}}
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <a href="/" class="brand">
+        <img src="/images/icon.png" alt="" width="34" height="34">
+        NearEats
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#how-it-works">How it works</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li class="nav-cta-mobile">
+            <a class="btn btn--primary btn--sm" href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006">Get the app</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--sm nav-cta" data-umami-event="appstore-click" data-umami-event-placement="{{SECTION}}-header" href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006">Get NearEats</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="crumbs"><a href="/">Home</a><span>/</span>{{SECTION_NAME}}</p>
+        <h1>{{TITLE}}</h1>
+        <p>{{LEDE}}</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="hub-grid">
+{{CARDS}}
+        </div>
+
+        <div class="article-cta">
+          <h2>Every one of these, in one app</h2>
+          <p>NearEats shows the restaurants, cafes and bars around you — with what's open right now, diet options, step-free access and real walking time. One-time $1.99, no subscription, no ads, no account.</p>
+          <a href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006" class="app-badge" data-umami-event="appstore-click" data-umami-event-placement="{{SECTION}}-hub" data-umami-event-page="{{SLUG}}" aria-label="Download NearEats on the App Store">
+              <img src="/images/app-store-badge.svg" alt="Download on the App Store" width="162" height="54">
+            </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="/" class="brand">
+            <img src="/images/icon.png" alt="" width="34" height="34">
+            NearEats
+          </a>
+          <p>Restaurants, cafes and bars near you, with the details that decide it. Built on open map data, with no account and nothing sold. One-time purchase. Built by 12F ApS in Denmark.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#how-it-works">How it works</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006">App Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>More</h3>
+          <ul>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/feed.xml">RSS feed</a></li>
+            <li><a href="/privacy-policy.html">Privacy policy</a></li>
+            <li><a href="https://12f.dk/">Contact &amp; support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 12F ApS. All rights reserved.</span>
+        <span>Requires iOS 18 or later · iPhone</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
