@@ -12,7 +12,7 @@ screenshotAlt: "A venue's features list in NearEats: vegan, halal, gluten-free a
 summary: >
   How the NearEats iPhone app finds restaurants, cafes and bars with vegan
   options nearby: a one-tap Vegan filter over OpenStreetMap's diet:vegan tag,
-  combined with open-now status and route-accurate walking time. Explains what
+  combined with open-now status and walking time. Explains what
   the vegan badge does and does not mean (it includes places with limited vegan
   options, not only fully vegan venues), the coverage limits of crowd-mapped
   data, and how it compares with HappyCow and Google Maps.
@@ -49,8 +49,8 @@ Each card in the list then tells you:
 
 - **Open now, closing soon or closed**, worked out from the place's opening hours —
   "Closes in 25 min" is the line that saves the walk.
-- **Walking time**, calculated on the actual street route rather than as the crow
-  flies.
+- **Walking time** from where you stand — and when you open a venue, the time along
+  the actual street route.
 - **Cuisine**, so you can tell a vegan bakery from an Ethiopian restaurant with a
   vegan platter.
 - **The other diet badges** — vegetarian, gluten-free, halal, kosher, dairy-free —
@@ -71,7 +71,7 @@ The filters combine. The useful combinations for a vegan in an unfamiliar city:
 | Vegan + Open late | Which vegan options are still serving after 22:00? |
 | Vegan + Outdoor seating | Somewhere to sit outside on a warm evening |
 | Vegan + Wi-Fi (Cafes) | A cafe with oat milk and a socket for an hour of work |
-| Vegan + Wheelchair | Step-free and vegan, without phoning ahead |
+| Vegan + Wheelchair accessible | Step-free and vegan, without phoning ahead |
 
 Can't decide between the six that are left? **Surprise me** picks one for you,
 weighted towards places that are open now.

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Restaurant Picker Near Me: Surprise Me App | NearEats</title>
+  <meta name="description" content="Can't decide where to eat? Surprise me picks a random restaurant, cafe or bar near you, favouring places open right now, within your filters. $1.99 once.">
+  <meta name="author" content="Robert Jensen">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#FFB025" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F0D0B" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6754101006">
+
+  <link rel="canonical" href="https://neareats.12f.dk/find/random-restaurant-picker-app/">
+
+  <meta property="og:title" content="Random restaurant picker near me: one tap when nobody can decide">
+  <meta property="og:description" content="Can't decide where to eat? Surprise me picks a random restaurant, cafe or bar near you, favouring places open right now, within your filters. $1.99 once.">
+  <meta property="og:image" content="https://neareats.12f.dk/images/pages/random-restaurant-picker-app.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neareats.12f.dk/find/random-restaurant-picker-app/">
+  <meta property="og:site_name" content="NearEats">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Random restaurant picker near me: one tap when nobody can decide">
+  <meta name="twitter:description" content="Can't decide where to eat? Surprise me picks a random restaurant, cafe or bar near you, favouring places open right now, within your filters. $1.99 once.">
+  <meta name="twitter:image" content="https://neareats.12f.dk/images/pages/random-restaurant-picker-app.png">
+
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+  <link rel="alternate" type="application/rss+xml" title="NearEats Blog" href="/feed.xml">
+  <link rel="preconnect" href="https://umami.robert-jensen.dk" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the neareats.12f.dk production site. -->
+<script>
+(function(){var H="neareats.12f.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="cc5a74eb-0eb3-438f-894f-d32d250160bf";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Random restaurant picker near me: one tap when nobody can decide",
+    "description": "Can't decide where to eat? Surprise me picks a random restaurant, cafe or bar near you, favouring places open right now, within your filters. $1.99 once.",
+    "url": "https://neareats.12f.dk/find/random-restaurant-picker-app/",
+    "inLanguage": "en",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "keywords": "random restaurant picker, random restaurant generator near me, where should I eat app, restaurant decider app, pick a restaurant for me",
+    "primaryImageOfPage": "https://neareats.12f.dk/images/pages/random-restaurant-picker-app.png",
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "NearEats",
+      "applicationCategory": "TravelApplication",
+      "applicationSubCategory": "Food & Drink",
+      "operatingSystem": "iOS 18.0 or later",
+      "url": "https://neareats.12f.dk/",
+      "downloadUrl": "https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006",
+      "offers": { "@type": "Offer", "price": "1.99", "priceCurrency": "USD" }
+    },
+    "author": { "@type": "Person", "name": "Robert Jensen", "url": "https://neareats.12f.dk/about.html" },
+    "publisher": { "@type": "Organization", "name": "12F ApS", "url": "https://12f.dk/" }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Surprise me completely random?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is random, but weighted. A place that is open now is three times as likely to be picked as a place with unknown hours, and six times as likely as a place that is closed. Closed places are never fully excluded, so the button always gives you an answer, but most picks are somewhere you can go right now."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Surprise me respect my filters?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It picks from the list you are currently looking at, after your search text and filter chips. If you have Vegan and Wheelchair accessible switched on, the pick is always a place that is both."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use it for cafes and bars?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Surprise me works in all three categories: Restaurants, Cafes and Bars. Switch the category first, then tap it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if I don't like the pick?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tap it again for another draw. Many people find that their reaction to the first pick tells them what they actually wanted."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is NearEats a random restaurant generator website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It is an iPhone app that costs $1.99 once, with no ads and no account. It draws from the real places around you, as mapped on OpenStreetMap and Apple Maps, with their opening hours, walking time and diet details."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://neareats.12f.dk/" },
+      { "@type": "ListItem", "position": 2, "name": "Find by need", "item": "https://neareats.12f.dk/find/" },
+      { "@type": "ListItem", "position": 3, "name": "Random restaurant picker near me: one tap when nobody can decide", "item": "https://neareats.12f.dk/find/random-restaurant-picker-app/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <a href="/" class="brand">
+        <img src="/images/icon.png" alt="" width="34" height="34">
+        NearEats
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#how-it-works">How it works</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li class="nav-cta-mobile">
+            <a class="btn btn--primary btn--sm" href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006">Get the app</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--sm nav-cta" data-umami-event="appstore-click" data-umami-event-placement="find-header" href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006">Get NearEats</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero lp-hero">
+      <div class="wrap">
+        <div class="lp-copy">
+          <p class="crumbs"><a href="/">Home</a><span>/</span><a href="/find/">Find by need</a></p>
+          <h1>Random restaurant picker near me: one tap when nobody can decide</h1>
+          <p class="hero-sub">Filter to what the group can live with, then tap Surprise me. NearEats picks one place at random, leaning strongly towards places open right now, and shows it on the map.</p>
+          <div class="cta-row">
+            <a href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006" class="app-badge" data-umami-event="appstore-click" data-umami-event-placement="find-hero" data-umami-event-page="random-restaurant-picker-app" aria-label="Download NearEats on the App Store">
+              <img src="/images/app-store-badge.svg" alt="Download on the App Store" width="162" height="54" fetchpriority="high">
+            </a>
+          </div>
+          <ul class="hero-trust">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>$1.99 once, yours forever</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>No account, no ads</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Nothing sold</li>
+          </ul>
+        </div>
+        <div class="phone">
+          <img src="/images/screenshots/en-US/04-Surprise.webp" alt="NearEats after tapping Surprise me: one venue picked at random and highlighted on the map and in the list" width="640" height="1391" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <article class="article" style="padding-top:24px">
+      <div class="wrap">
+        <div class="prose">
+          <p><strong>Short answer:</strong> NearEats is a $1.99 iPhone app that maps the restaurants, cafes and bars around you. Its <strong>Surprise me</strong> button picks one at random from your current list, so it respects your filters, and weights the draw strongly towards places <strong>open right now</strong>. The pick is highlighted on the map and in the list, with the walking time and a route. No account, no ads, no subscription.</p>
+
+          <h2>The loop it ends</h2>
+
+          <p>"Where do you want to eat?" "I don't mind, you pick." "No, you pick." Decision fatigue is real, and it is worse in a new city, where every option is unknown and every street has twenty of them. More choice does not help. It makes the choice slower.</p>
+
+          <p>Surprise me ends it. You decide the <strong>constraints</strong>, which a group can usually agree on, and leave the <strong>choice</strong> to chance.</p>
+
+          <h2>How the pick works</h2>
+
+          <p>The button sits in the header, with a wand icon. Tap it and NearEats:</p>
+
+          <ol>
+            <li><strong>Takes the list you are looking at</strong>, after your search text and any filter chips.</li>
+            <li><strong>Weights each place by its status right now</strong>:</li>
+          </ol>
+
+          <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Venue status</th><th scope="col">Weight</th><th scope="col">Relative chance</th></tr></thead>
+            <tbody>
+              <tr><td>Open now</td><td>3</td><td>The favourite</td></tr>
+              <tr><td>Hours unknown</td><td>1</td><td>A third as likely as open</td></tr>
+              <tr><td>Closed</td><td>0.5</td><td>A sixth as likely as open</td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <ol>
+            <li><strong>Draws one</strong>, then centres the map on it and highlights it in the list.</li>
+          </ol>
+
+          <p>Closed places are never fully excluded. That way the button always works, even at 04:00, when nothing is open. In a normal list at a normal hour, most picks are somewhere you can walk into now. Unknown hours count for a little: they might be open, and the place itself might be good.</p>
+
+          <h2>Constraints first, then chance</h2>
+
+          <p>The trick is to make the random pick safe by filtering first. Some combinations that work:</p>
+
+          <ul>
+            <li><strong>Vegan + Open now, then Surprise me</strong>: a plant-based meal, picked for you, open.</li>
+            <li><strong>Wheelchair accessible, then Surprise me</strong>: chance within what works for everyone.</li>
+            <li><strong>Cafes + Wi-Fi, then Surprise me</strong>: an unknown coffee shop to work from.</li>
+            <li><strong>Bars + Open late, then Surprise me</strong>: the second stop of the evening.</li>
+            <li><strong>A cuisine chip, then Surprise me</strong>: "we want Thai, any Thai."</li>
+            <li><strong>Search <em>halal</em> or <em>gluten free</em>, then Surprise me</strong>: the pick is always a place recorded that way.</li>
+          </ul>
+
+          <figure class="post-figure post-figure--phone">
+            <div class="phone"><img src="/images/screenshots/en-US/02-MainList.webp" alt="The NearEats list of restaurants nearby, each card showing open-now status, cuisine, diet badges and walking time" width="640" height="1391" loading="lazy" decoding="async"></div>
+            <figcaption>The list after filtering. Surprise me only ever picks from what is on it.</figcaption>
+          </figure>
+
+          <h2>Why random is not as silly as it sounds</h2>
+
+          <p>When you are hungry in a new place, the usual way to choose is a star rating. Star ratings are a poor guide abroad: they mix locals with tourists, reward places that ask for reviews, and say nothing about whether the place is open or can feed your diet. We wrote about <a href="/blog/why-review-scores-are-a-bad-way-to-choose-a-restaurant-when-travelling/">why review scores are a bad way to choose when travelling</a>.</p>
+
+          <p>A random pick from places that meet your real needs (open, close, vegan, step-free) often beats the top-rated place twenty minutes away. And it is how regular spots get found: a random pick that turns out good becomes the place you go back to. Our guide to <a href="/blog/first-month-in-a-new-city-finding-your-regular-spots/">your first month in a new city</a> is built on that idea. Save the good ones with the heart, and mark the places you've been as visited.</p>
+
+          <h2>Three ways people use it</h2>
+
+          <p><strong>The group vote, skipped.</strong> Everyone states one constraint: "vegetarian", "not more than ten minutes", "somewhere I can sit outside". Turn those into chips and a search word, then let Surprise me choose. Nobody had to pick, and nobody's constraint was ignored.</p>
+
+          <p><strong>The explorer's habit.</strong> In a city where you are staying a while, use Surprise me once a week with only Open now switched on. Over a month you visit places you would never have chosen from a list, because the list always puts the same familiar names in front of you.</p>
+
+          <p><strong>The tiebreak.</strong> You have narrowed it to four places and the conversation is going in circles. Search for the cuisine you agreed on, check the count, tap once. If the pick disappoints everyone, you have learned which of the other three you really wanted.</p>
+
+          <p>In a dense centre a 1 km radius gives Surprise me plenty to choose from. In a small town, widen the search radius first (5, 10 or 25 km) so the draw has more than a handful of places to pick from.</p>
+
+          <h2>What it can't do</h2>
+
+          <p>Surprise me picks from facts, not taste. NearEats has no ratings, reviews or photos, so the pick knows that a place is open, a short walk away and vegan. It does not know whether you will love it. If the pick looks wrong, tap again. Many people find their reaction to the first pick tells them what they wanted all along.</p>
+
+          <h2>Who it's for</h2>
+
+          <ul>
+            <li><strong>Couples and groups</strong> stuck in the "you pick" loop.</li>
+            <li><strong>The traveller</strong> for whom every option is new anyway, so the order hardly matters.</li>
+            <li><strong>Anyone in a rut</strong> who goes to the same three places and wants the city to choose the fourth.</li>
+          </ul>
+
+          <p>Prefer to pick from the open places yourself? The <a href="/find/restaurants-open-now-app/">open now page</a> shows how status is worked out.</p>
+        </div>
+
+        <div class="lp-mid-cta">
+          <p><strong>NearEats, $1.99 once.</strong> Restaurants, cafes and bars near you, with open-now status, diet and access details and the walking time. No subscription, no ads, no account.</p>
+          <a href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006" class="app-badge" data-umami-event="appstore-click" data-umami-event-placement="find-mid" data-umami-event-page="random-restaurant-picker-app" aria-label="Download NearEats on the App Store">
+              <img src="/images/app-store-badge.svg" alt="Download on the App Store" width="162" height="54">
+            </a>
+        </div>
+
+        <section class="post-faq">
+          <h2>Common questions</h2>
+          <details class="post-faq-item">
+            <summary>Is Surprise me completely random?</summary>
+            <p>It is random, but weighted. A place that is open now is three times as likely to be picked as a place with unknown hours, and six times as likely as a place that is closed. Closed places are never fully excluded, so the button always gives you an answer, but most picks are somewhere you can go right now.</p>
+          </details>
+          <details class="post-faq-item">
+            <summary>Does Surprise me respect my filters?</summary>
+            <p>Yes. It picks from the list you are currently looking at, after your search text and filter chips. If you have Vegan and Wheelchair accessible switched on, the pick is always a place that is both.</p>
+          </details>
+          <details class="post-faq-item">
+            <summary>Can I use it for cafes and bars?</summary>
+            <p>Yes. Surprise me works in all three categories: Restaurants, Cafes and Bars. Switch the category first, then tap it.</p>
+          </details>
+          <details class="post-faq-item">
+            <summary>What if I don't like the pick?</summary>
+            <p>Tap it again for another draw. Many people find that their reaction to the first pick tells them what they actually wanted.</p>
+          </details>
+          <details class="post-faq-item">
+            <summary>Is NearEats a random restaurant generator website?</summary>
+            <p>No. It is an iPhone app that costs $1.99 once, with no ads and no account. It draws from the real places around you, as mapped on OpenStreetMap and Apple Maps, with their opening hours, walking time and diet details.</p>
+          </details>
+        </section>
+
+        <p class="editorial-note">
+          Written with AI help, then checked against the shipped app and edited by
+          <a href="/about.html" rel="author">Robert Jensen</a>. Last updated <time datetime="2026-12-13">13 December 2026</time>.
+        </p>
+
+        <nav class="lp-links" aria-label="Related pages">
+          <h2>Related</h2>
+          <ul>
+            <li><a href="/find/restaurants-open-now-app/">Restaurants open now<span>The Open now filter, the 'Closes in 25 min' warning and the next opening time for closed places: how NearEats works out what is open, and where opening hours data still goes wrong.</span></a></li>
+            <li><a href="/find/restaurant-finder-app-for-travel/">Restaurant finder for travel<span>What a traveller needs from a food app in the first hour in a new city: what's around, what's open, how far it is, and the details that decide it — with no account to set up first.</span></a></li>
+            <li><a href="/blog/first-month-in-a-new-city-finding-your-regular-spots/">Moving to a new city: finding your regular spots in the first month<span>The 20-minute ring that matters, the venue types that become regulars, how to vet a place in one visit, and the three things to settle before you call a table your own.</span></a></li>
+            <li><a href="/blog/why-review-scores-are-a-bad-way-to-choose-a-restaurant-when-travelling/">Why review scores are a bad way to choose a restaurant when travelling<span>Review scores are anchored to the city they're in, not to your expectations. What 4.4 actually means, the signals that survive travel, and the one question worth asking before you order.</span></a></li>
+            <li><a href="/find/bar-finder-app/">Bar and pub finder<span>The Bars category covers bars, pubs and beer gardens, with Open now, Open late and Outdoor seating filters, plus search for craft beer, cocktails or a fireplace, and a red warning for cash-only places.</span></a></li>
+            <li><a href="/find/cafe-finder-app/">Cafe and coffee shop finder<span>The Cafes category with Wi-Fi and Outdoor seating filters, plus search for breakfast, brunch, takeaway and organic. For the remote worker, the early riser and the coffee hunter in a new city.</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="article-cta">
+          <h2>Know where to eat before you start walking</h2>
+          <p>NearEats shows the restaurants, cafes and bars around you — with what's open right now, diet options, step-free access and real walking time. One-time $1.99, no subscription.</p>
+          <a href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006" class="app-badge" data-umami-event="appstore-click" data-umami-event-placement="find-footer" data-umami-event-page="random-restaurant-picker-app" aria-label="Download NearEats on the App Store">
+              <img src="/images/app-store-badge.svg" alt="Download on the App Store" width="162" height="54">
+            </a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="/" class="brand">
+            <img src="/images/icon.png" alt="" width="34" height="34">
+            NearEats
+          </a>
+          <p>Restaurants, cafes and bars near you, with the details that decide it. Built on open map data, with no account and nothing sold. One-time purchase. Built by 12F ApS in Denmark.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Product</h3>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#how-it-works">How it works</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/find/">Find by need</a></li>
+            <li><a href="/compare/">Compare apps</a></li>
+            <li><a href="https://apps.apple.com/us/app/neareats-restaurant-finder/id6754101006">App Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>More</h3>
+          <ul>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/feed.xml">RSS feed</a></li>
+            <li><a href="/privacy-policy.html">Privacy policy</a></li>
+            <li><a href="https://12f.dk/">Contact &amp; support</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 12F ApS. All rights reserved.</span>
+        <span>Requires iOS 18 or later · iPhone</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
