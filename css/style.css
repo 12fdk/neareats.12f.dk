@@ -1548,3 +1548,21 @@ a.tag:hover { text-decoration: none; filter: brightness(0.97); }
 .prose .post-figure--phone { text-align: center; margin-block: 2em; }
 .prose .post-figure--phone .phone { width: 250px; max-width: 70%; margin: 0 auto; }
 .prose .post-figure--phone .phone img { width: 100%; border-radius: 34px; box-shadow: none; }
+
+/* Homepage links into the landing pages */
+.need-links { margin-top: 36px; text-align: center; }
+.need-links p { color: var(--ink-2); margin-bottom: 12px; font-weight: 600; }
+.need-links ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.need-links a {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--blue-strong);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+.need-links a:hover { border-color: var(--blue); }
+.compare-more { max-width: 860px; margin: 28px auto 0; text-align: center; color: var(--ink-2); }
